@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>nokt</title>
+        <link>https://raw.githubusercontent.com/marcelvict/nokt-releases/main/appcast.xml</link>
+        <description>Update feed for nokt, a notch-anchored task manager for macOS.</description>
+        <language>en</language>
+        <!--
+            No <item> entries yet: nothing has been released.
+            A well-formed empty feed is deliberate — Sparkle parses it cleanly and
+            reports "you're up to date", whereas a missing file would 404 and
+            surface an error to the user.
+
+            Each release appends one <item>; `generate_appcast` can write these for
+            you, or add them by hand following docs/RELEASING.md in the app repo.
+        -->
+    </channel>
+</rss>
